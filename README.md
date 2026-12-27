@@ -45,10 +45,10 @@
 <a href="YOUR_INSTAGRAM_URL">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://vercel.com/vikashrpc6">
 <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto: vikash.rpc6@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
