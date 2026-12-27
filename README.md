@@ -42,9 +42,6 @@
 <a href="https://www.linkedin.com/in/vikash-kumar-244a02184/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="YOUR_INSTAGRAM_URL">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
 <a href="https://vercel.com/vikashrpc6">
 <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
@@ -59,7 +56,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind" />
 
 </div>
 
@@ -75,7 +72,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma" />
+<img src="https://skillicons.dev/icons?i=git,github,postman,npm" />
 
 </div>
 
